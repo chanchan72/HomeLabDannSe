@@ -1,0 +1,48 @@
+:host { display: block; position: relative; flex: none; align-self: flex-start; color: var(--ink); }
+summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: .36rem;
+  cursor: pointer;
+  background: var(--ivory);
+  padding: .23rem .4rem .23rem .23rem;
+  border-radius: 2rem;
+}
+summary::-webkit-details-marker { display: none; }
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  font-weight: 800;
+  background: var(--forest);
+  color: var(--ivory);
+}
+.profile-panel {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% + .45rem);
+  inset-inline-end: 0;
+  width: min(16rem, 74vw);
+  padding: .7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: var(--ivory);
+  box-shadow: var(--shadow);
+}
+.profile-panel p { margin: .4rem .55rem; font-weight: 700; overflow-wrap: anywhere; }
+.profile-panel button,.profile-panel a {
+  display: flex;
+  gap: .45rem;
+  width: 100%;
+  padding: .6rem .55rem;
+  color: var(--ink);
+  text-decoration: none;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  text-align: start;
+}
+.profile-panel button:hover,.profile-panel a:hover { background: var(--sage); }

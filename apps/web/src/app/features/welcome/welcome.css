@@ -1,0 +1,78 @@
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1.15rem, 4vw, 3.5rem);
+  border-radius: 0 var(--radius-lg) 0 0;
+  background: linear-gradient(90deg, #142b25 0%, #142b25ea 38%, #142b2577 100%),
+    url('/assets/mountain.jpg') center 55% / cover;
+  color: var(--ivory);
+}
+.welcome { min-width: 0; }
+.greeting { margin: 0 0 .6rem; color: #d5e7d9; font-weight: 650; overflow-wrap: anywhere; }
+h1 { margin-bottom: .9rem; font-size: clamp(1.9rem, 5vw, 4rem); letter-spacing: -.055em; }
+.introduction { max-width: 36rem; margin: 0 0 1.35rem; color: #eef4ef; }
+.hero .primary { border-color: #dcead9; background: #dcead9; color: #142b25; }
+.hero .primary:hover { background: white; }
+.overview { padding: clamp(1.1rem, 3vw, 2.6rem); }
+.overview h2 { margin-bottom: .4rem; font-size: clamp(1.3rem, 3vw, 1.85rem); letter-spacing: -.035em; }
+.section-description { margin: 0 0 1.1rem; color: var(--muted); }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.device, .feature {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fdfcf8;
+}
+.device-header { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .35rem; }
+.device-icon, .feature > hl-icon { color: var(--forest); }
+.device-icon {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  background: var(--sage);
+  border-radius: var(--radius-sm);
+  font-size: 1.17rem;
+}
+.status {
+  padding: .2rem .55rem;
+  border-radius: 1rem;
+  background: var(--sand);
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 650;
+}
+h3 { margin: 0; font: 750 1.1rem/1.25 var(--font-title); }
+.grid p { margin: 0; color: var(--muted); font-size: .9rem; }
+.device dl { margin: auto 0 0; padding-top: .65rem; font-size: .86rem; }
+.device dl div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem .6rem;
+  border-top: 1px solid var(--line);
+  padding: .4rem 0;
+}
+.device dd { margin: 0; color: var(--muted); }
+
+@media (max-width: 800px) {
+  .hero { border-radius: 0; }
+}
+
+@media (max-width: 500px) {
+  .hero { position: relative; display: block; }
+  .greeting { min-height: 2.9rem; padding-inline-end: 4.4rem; }
+  .hero hl-profile-menu { position: absolute; inset-block-start: 1rem; inset-inline-end: 1rem; }
+}

@@ -1,0 +1,100 @@
+.hero {
+  min-height: 12.1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1.15rem, 2.45vw, 2.4rem);
+  border-radius: 0 var(--radius-lg) 0 0;
+  background: linear-gradient(90deg, var(--ivory) 4%, #f6f4eff2 27%, #f6f4efa8 47%, #f6f4ef12 72%), url('/assets/mountain.jpg') center 54% / cover;
+}
+.hero h1 {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.85rem, 4vw, 3.1rem);
+  letter-spacing: -.055em;
+  overflow-wrap: anywhere;
+}
+.hero h1 hl-icon { color: var(--plum); font-size: .58em; }
+.spaces {
+  display: inline-flex;
+  border-radius: 3rem;
+  background: var(--ivory);
+  box-shadow: 0 1px 5px #233f372e;
+}
+.spaces button {
+  padding: .65rem clamp(.6rem, 2vw, 1.7rem);
+  border: 0;
+  background: transparent;
+  border-radius: inherit;
+  color: var(--ink);
+  white-space: nowrap;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: .42rem;
+}
+.spaces button[aria-pressed='true'] { color: white; background: var(--forest); }
+.dashboard-content {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(13rem, 24%);
+  gap: clamp(.8rem, 1.45vw, 1.35rem);
+  padding: clamp(.85rem, 1.65vw, 1.65rem);
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0, 1fr));
+  grid-auto-rows: minmax(13rem,auto);
+  gap: clamp(.65rem, 1.45vw, 1.2rem);
+}
+.module-card {
+  display: grid;
+  grid-template-rows: 1fr;
+  border-radius: var(--radius);
+  background: var(--sage);
+  color: var(--ink);
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color .17s ease;
+}
+.module-card:nth-child(2), .module-card.photo-card { background: var(--sand); }
+.module-card:hover { background: #cbd8c1; }
+.module-card:nth-child(2):hover, .module-card.photo-card:hover { background: #e6decc; }
+.photo-card { grid-template-rows: 7rem 1fr; }
+.photo-card img { width: 100%; height: 100%; object-fit: cover; }
+.card-body { position: relative; padding: clamp(.75rem,1.55vw,1.5rem); padding-bottom: 2.7rem; }
+.card-icon { color: var(--forest); font-size: 2.35rem; margin-bottom: .5rem; }
+.photo-card .card-icon { font-size: 1rem; vertical-align: middle; margin: 0 .25rem 0 0; }
+.module-card h2 { margin: 0 0 .42rem; font-size: clamp(1.06rem,1.65vw,1.58rem); letter-spacing: -.035em; }
+.photo-card h2 { display: inline; vertical-align: middle; }
+.module-card p { margin: .35rem 0 0; line-height: 1.42; font-size: .9rem; }
+.card-arrow { position: absolute; display: grid; place-items: center; bottom: .65rem; inset-inline-end: .7rem; width: 1.85rem; height: 1.85rem; border-radius: 50%; color: var(--aubergine); background: #e7dce9; }
+.events { border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.events h2 { display: flex; align-items: center; gap: .52rem; font-size: 1.15rem; margin: 0 0 .4rem; letter-spacing: -.04em; }
+.events ul { list-style: none; padding: 0; margin: .7rem 0 1rem; }
+.events li { display: flex; align-items: center; gap: .6rem; padding: .8rem 0; border-top: 1px solid var(--line); font-size: .81rem; }
+.events li:last-child { border-bottom: 1px solid var(--line); }
+.date { display: grid; place-items: center; flex: none; width: 2.55rem; padding: .3rem 0; border-radius: var(--radius-sm); background: var(--sage); color: var(--forest); font-size: 1.2rem; font-weight: 800; line-height: 1.12; }
+.date small { font-size: .65rem; }
+.events li:nth-child(even) .date { background: #e7dce9; color: var(--aubergine); }
+.hour { display: block; margin-top: .2rem; }
+.events .secondary { display: flex; width: fit-content; margin: auto; }
+@media (max-width: 1100px) {
+  .dashboard-content { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 800px) {
+  .hero { border-radius: 0; }
+}
+@media (max-width: 550px) {
+  .hero { position: relative; min-height: 10rem; padding: 1.1rem .8rem; background-position: 58% 50%; }
+  .hero h1 { font-size: 1.75rem; padding-inline-end: 4.5rem; }
+  .profile-menu { position: absolute; top: 1.1rem; inset-inline-end: .8rem; }
+  .cards { grid-template-columns: repeat(2,minmax(0, 1fr)); grid-auto-rows: auto; }
+}
+@media (max-width: 330px) {
+  .spaces button { font-size: .76rem; }
+  .cards { grid-template-columns: 1fr; }
+}
+

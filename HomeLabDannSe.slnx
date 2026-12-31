@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HomeLabDannSe.API/HomeLabDannSe.API.csproj" />
+    <Project Path="src/HomeLabDannSe.Business/HomeLabDannSe.Business.csproj" />
+    <Project Path="src/HomeLabDannSe.DataAccess/HomeLabDannSe.DataAccess.csproj" />
+    <Project Path="src/HomeLabDannSe.Entities/HomeLabDannSe.Entities.csproj" />
+  </Folder>
+</Solution>
